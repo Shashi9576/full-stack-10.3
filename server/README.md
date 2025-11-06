@@ -1,0 +1,1 @@
+Social media server. Use .env to set MONGO_URI and JWT_SECRET.

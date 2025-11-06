@@ -1,0 +1,1 @@
+Social media app (separate client and server). Start server on port 5000 and client on 5173. Use .env for server Mongo URI and JWT secret.
